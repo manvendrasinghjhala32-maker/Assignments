@@ -5,7 +5,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const connectDB = async () => {
   try {
-    const url = process.env.MONGODB_URI || "mongodb+srv://heenalchauhan06_db_user:3PdICI5O0Az9m4uK@project.wbqxju6.mongodb.net/testdb";
+    const url = process.env.MONGODB_URI || "mongodb+srv://manvendrasinghjhala114_db_user:<db_password>@cluster0.rw19ynv.mongodb.net/?appName=Cluster0";
 
     await mongoose.connect(url);
     console.log("MongoDB connected successfully");
